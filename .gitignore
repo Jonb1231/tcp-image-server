@@ -1,0 +1,4 @@
+*.o
+uqfaceclient
+uqfacedetect
+.DS_Store
